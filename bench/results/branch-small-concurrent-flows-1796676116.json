@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "profile": "branch-small",
+  "mode": "concurrent-flows",
+  "unix_time_secs": 1796676116,
+  "git_sha": "30c638f89bd0424d36aa66f342031aa503ccb798",
+  "dimensions": {
+    "packet_size": 1500,
+    "policy_rules": 100,
+    "inspection": "url-cat"
+  },
+  "concurrent_flows": {
+    "max_active_flows": 118262016
+  },
+  "resources": {
+    "mean_cpu_busy_pct": 25.22775745026978,
+    "peak_rss_bytes": 4567040
+  },
+  "target_gbps": 0.8
+}
