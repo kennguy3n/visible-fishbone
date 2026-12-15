@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "profile": "branch-medium",
+  "mode": "latency",
+  "unix_time_secs": 1797305168,
+  "git_sha": "56323d3e2dc9ee9c8ca33fe1b90f721cd634449d",
+  "dimensions": {
+    "packet_size": 1500,
+    "policy_rules": 100,
+    "inspection": "url-cat"
+  },
+  "latency": {
+    "p50_ns": 142,
+    "p95_ns": 226,
+    "p99_ns": 234,
+    "max_ns": 99889,
+    "clamped": 0
+  },
+  "resources": {
+    "mean_cpu_busy_pct": 25.245637137910684,
+    "peak_rss_bytes": 4567040
+  },
+  "target_gbps": 5.0
+}
