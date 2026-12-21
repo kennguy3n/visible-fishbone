@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "profile": "branch-medium",
+  "mode": "throughput",
+  "unix_time_secs": 1797871582,
+  "git_sha": "fce973ed0c2bae823008e394329dba4bed2c28cf",
+  "dimensions": {
+    "packet_size": 1500,
+    "policy_rules": 100,
+    "inspection": "url-cat"
+  },
+  "throughput": {
+    "max_pps": 6271082.114866372,
+    "max_gbps": 75.25298537839647,
+    "mean_gbps": 74.98987040071799
+  },
+  "resources": {
+    "mean_cpu_busy_pct": 26.63024737497574,
+    "peak_rss_bytes": 4599808
+  },
+  "target_gbps": 5.0,
+  "competitor_comparison": {
+    "sng_measured_gbps": 75.25298537839647,
+    "feature": "NGFW (URL filtering + app-id) throughput",
+    "rows": [
+      {
+        "competitor": "Fortinet FortiGate 60F",
+        "published_gbps": 1.0,
+        "delta_pct": 7425.298537839647,
+        "verdict": "SNG 75.25 Gbps (software, VM) vs Fortinet FortiGate 60F 1.00 Gbps published (+7425%) — informative, not apples-to-apples: SoC4-accelerated fixed appliance; SNG is software-only on a generic x86 VM"
+      }
+    ]
+  }
+}
